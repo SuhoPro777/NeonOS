@@ -1,0 +1,29 @@
+# /etc/systemd/user/neond.service
+# NeonOS Desktop Daemon — systemd user service
+#
+# Enable:  systemctl --user enable neond
+# Start:   systemctl --user start neond
+# Status:  systemctl --user status neond
+
+[Unit]
+Description=NeonOS Desktop Daemon
+Documentation=man:neond(1)
+After=graphical-session.target
+PartOf=graphical-session.target
+Wants=neond-hotkeys.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/neond
+Restart=on-failure
+RestartSec=2s
+Environment=DISPLAY=:0
+Environment=WAYLAND_DISPLAY=wayland-0
+Environment=XDG_RUNTIME_DIR=/run/user/%U
+
+# Ctrl+22 → sleep via SIGUSR1
+KillSignal=SIGTERM
+TimeoutStopSec=5s
+
+[Install]
+WantedBy=graphical-session.target
