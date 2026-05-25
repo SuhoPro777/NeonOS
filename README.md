@@ -101,7 +101,7 @@ Bu oddiy messenger emas. Bu — **kommunikatsiya operatsion tizimi**.
 
 ## 🚀 Xususiyatlar
 
-### Xavfsizlik vositalari (700+)
+### Xavfsizlik vositalari (100+)
 - **Tarmoq skanerlash**: PortScanner, NetMap, nmap, masscan
 - **Web xavfsizlik**: SQLMap, nikto, ffuf, nuclei, dalfox
 - **Kriptografiya**: AES-256, ChaCha20, RSA, BLAKE3 (kernel darajasida)

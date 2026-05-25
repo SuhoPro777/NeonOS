@@ -3,7 +3,7 @@
 ## Boshlanish
 
 ```bash
-git clone https://github.com/neonos/neonos
+git clone https://github.com/SuhoPro777/NeonOS
 cd neonos
 make test    # barcha testlar o'tishi kerak
 ```
@@ -29,5 +29,5 @@ make test    # barcha testlar o'tishi kerak
 
 ## Xavfsizlik zaifligini topganingizda
 
-**E'lon qilmang** — `security@neonos.dev` ga yozing.
+**E'lon qilmang** — `https://t.me/JavlonbekSafarov777` ga yozing.
 Responsible disclosure siyosatimiz bor.
